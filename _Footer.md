@@ -1,0 +1,1 @@
+Meie rühma liikmed on Hannes, Sofia ja Emma.
