@@ -6,4 +6,5 @@ Töö jaotasime järgmiselt:
 * Hannes tegi esimese lehe, aitas muuta CSS-i. Leht läks üles tema kodulehele.
 * Emma tegi teise lehe, lõi algse CSS-i ja panustas JavaScriptiga. Lisaks vastutas ta tähtaegadest kinnipidamise ja rühmasisese infovahetuse eest.
 * Sofia tegi kolmanda lehe, panustas JavaScriptiga, aitas muuta CSS-i. Lisaks vastutas ta tööde esitamise eest ja kood asub tema githubi repositooriumis.
+
 Kõik tiimiliikmed panustasid projekti võrdselt.
