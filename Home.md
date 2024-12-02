@@ -7,4 +7,4 @@ Töö jaotasime järgmiselt:
 * Emma tegi teise lehe, lõi algse CSS-i ja panustas JavaScriptiga. Lisaks vastutas ta tähtaegadest kinnipidamise ja rühmasisese infovahetuse eest.
 * Sofia tegi kolmanda lehe, panustas JavaScriptiga, aitas muuta CSS-i. Lisaks vastutas ta tööde esitamise eest ja kood asub tema githubi repositooriumis.
 
-Kõik tiimiliikmed panustasid projekti võrdselt.
+Kõik tiimiliikmed panustasid projekti võrdselt. Kokkuvõttes saime teostatud oma esialgse plaani ning oleme lõpptulemusega rahul, eriti seetõttu, et see oli meie esimene kokkupuude CSS-i, HTML-i ja JavaScriptiga.
